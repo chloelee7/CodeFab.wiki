@@ -21,12 +21,17 @@
 
 <img alt="image" src="https://github.com/user-attachments/assets/6c8480be-bafe-4c75-b4ee-16f10683de00" />
 
+### Facade 
+
+무상태 진입지점을 캡슐화
+
+<img alt="image" src="https://github.com/user-attachments/assets/9041784e-6695-413c-8172-0bc1af1b9eaf" />
+
 ### 패턴 협력 그래프
 
 `run <file>` 한 번의 실행에서 패턴들이 어떻게 맞물려 손을 넘기는지 — Strategy→Facade→Visitor→Interpreter→Closure/Environment/OutputSink.
 
 <img alt="image" src="https://github.com/user-attachments/assets/cd9390fb-b1c3-443e-a57b-feb9ca46abbc" />
-
 
 ---
 
