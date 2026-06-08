@@ -13,7 +13,7 @@
 
 `Main.dispatch`가 인자로 모드를 고르고 종료 코드만 반환. 구현체 추가 = 새 모드(OCP).
 
-<img alt="image" src="https://github.com/user-attachments/assets/ae7219ca-5185-489d-a759-7a9b1bff5b95" />
+<img alt="image" src="https://github.com/user-attachments/assets/76c2283d-0c72-4e9a-adf5-5c4ee7672b22" />
 
 ### Command — 디버거 명령 레지스트리 디스패치
 
